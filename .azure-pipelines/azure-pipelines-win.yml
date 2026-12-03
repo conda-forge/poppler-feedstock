@@ -21,7 +21,9 @@ jobs:
         vm_image: windows-2022
   timeoutInMinutes: 360
   variables:
-    UPLOAD_TEMP: D:\\tmp
+  - name: UPLOAD_TEMP
+    value: D:\\tmp
+  - group: anaconda-org
 
   steps:
     - script: |
