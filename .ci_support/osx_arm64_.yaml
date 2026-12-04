@@ -5,7 +5,7 @@ brotli:
 c_compiler:
 - clang
 c_compiler_version:
-- '21'
+- '22'
 c_stdlib:
 - macosx_deployment_target
 c_stdlib_version:
@@ -21,7 +21,7 @@ curl:
 cxx_compiler:
 - clangxx
 cxx_compiler_version:
-- '21'
+- '22'
 expat:
 - '2'
 fontconfig:
@@ -40,6 +40,8 @@ libcurl:
 - '8'
 libiconv:
 - '1'
+libintl_devel:
+- '1'
 libjpeg_turbo:
 - '3'
 libpng:
@@ -55,7 +57,7 @@ nss:
 openjpeg:
 - '2'
 poppler:
-- '26.07'
+- '26.11'
 qt_main:
 - '5.15'
 target_platform:
