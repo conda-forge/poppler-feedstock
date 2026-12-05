@@ -55,7 +55,7 @@ nss:
 openjpeg:
 - '2'
 poppler:
-- '26.07'
+- '26.11'
 qt_main:
 - '5.15'
 target_platform:
