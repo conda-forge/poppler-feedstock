@@ -30,8 +30,6 @@ lcms2:
 - '2'
 libboost_devel:
 - '1.90'
-libbrotlienc:
-- '1.2'
 libcurl:
 - '8'
 libiconv:
@@ -46,8 +44,6 @@ libtiff:
 - '4.7'
 openjpeg:
 - '2'
-poppler:
-- '26.12'
 qt_main:
 - '5.15'
 target_platform:
