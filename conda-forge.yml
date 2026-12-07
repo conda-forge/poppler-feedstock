@@ -7,8 +7,8 @@ github:
   branch_name: main
   tooling_branch_name: main
 provider:
-  linux_aarch64: azure
-  linux_ppc64le: azure
-  win: azure
+  linux_aarch64: default
+  linux_ppc64le: default
+  win: default
   osx_arm64: default
 test: native_and_emulated
