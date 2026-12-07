@@ -41,7 +41,7 @@ libcurl:
 libiconv:
 - '1'
 libintl_devel:
-- '0.25'
+- '1'
 libjpeg_turbo:
 - '3'
 libpng:
@@ -57,7 +57,7 @@ nss:
 openjpeg:
 - '2'
 poppler:
-- '26.11'
+- '26.12'
 qt_main:
 - '5.15'
 target_platform:
