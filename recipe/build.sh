@@ -17,7 +17,7 @@ extra_cmake_args=(
 
 # For now, we're not building the Qt subpackage in some cross scenarios, and the
 # build system requires us to explicitly disable it. The filter here needs to
-# say synchronized with the subpackage `skip` logic in `meta.yaml`.
+# say synchronized with the subpackage `skip` logic in `recipe.yaml`.
 case "${target_platform}" in
     linux-ppc64le|osx-arm64)
         extra_cmake_args+=(-DENABLE_QT5=OFF)
